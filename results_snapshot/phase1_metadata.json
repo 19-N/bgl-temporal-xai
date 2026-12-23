@@ -1,0 +1,172 @@
+{
+  "parser_fitted": false,
+  "model_trained": false,
+  "random_seed": 42,
+  "window_size": 100,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "inspection_report": {
+    "total_lines": 4747963,
+    "valid_lines": 4747963,
+    "malformed_or_empty_lines": 0,
+    "normal_messages": 4399503,
+    "anomalous_messages": 348460,
+    "overall_message_anomaly_ratio": 0.07339147335394147,
+    "timestamp_min": 1117838570,
+    "timestamp_max": 1136390405,
+    "distinct_alert_labels": 41,
+    "top_10_alert_labels": [
+      {
+        "label": "KERNDTLB",
+        "count": 152734
+      },
+      {
+        "label": "KERNSTOR",
+        "count": 63491
+      },
+      {
+        "label": "APPSEV",
+        "count": 49651
+      },
+      {
+        "label": "KERNMNTF",
+        "count": 31531
+      },
+      {
+        "label": "KERNTERM",
+        "count": 23338
+      },
+      {
+        "label": "KERNREC",
+        "count": 6145
+      },
+      {
+        "label": "APPREAD",
+        "count": 5983
+      },
+      {
+        "label": "KERNRTSP",
+        "count": 3983
+      },
+      {
+        "label": "APPRES",
+        "count": 2370
+      },
+      {
+        "label": "APPUNAV",
+        "count": 2048
+      }
+    ],
+    "was_originally_chronologically_sorted": true,
+    "malformed_lines": [],
+    "malformed_lines_truncated": false
+  },
+  "split_verification": {
+    "ratios": {
+      "train": 0.7,
+      "val": 0.1,
+      "test": 0.2
+    },
+    "cut_adjustments": {
+      "train_val": {
+        "original_cut_index": 3323574,
+        "adjusted_cut_index": 3323694,
+        "rows_moved": 120
+      },
+      "val_test": {
+        "original_cut_index": 3798370,
+        "adjusted_cut_index": 3798408,
+        "rows_moved": 38
+      }
+    },
+    "sizes_sum_to_total": true,
+    "zero_chrono_idx_overlap": true,
+    "temporal_order_verified": true,
+    "boundary_timestamp_ties": {
+      "train_val": {
+        "boundary_timestamp": 1125694247,
+        "rows_left_sharing_timestamp": 25,
+        "rows_right_sharing_timestamp": 120,
+        "real_tie_exists": true
+      },
+      "val_test": {
+        "boundary_timestamp": 1131060239,
+        "rows_left_sharing_timestamp": 22,
+        "rows_right_sharing_timestamp": 38,
+        "real_tie_exists": true
+      }
+    },
+    "split_stats": {
+      "train": {
+        "rows": 3323694,
+        "fraction": 0.7000252529347849,
+        "timestamp_min": 1117838570,
+        "timestamp_max": 1125694247,
+        "time_range_utc": {
+          "start": "2005-06-03T22:42:50+00:00",
+          "end": "2005-09-02T20:50:47+00:00"
+        },
+        "normal_messages": 3061147,
+        "anomalous_messages": 262547,
+        "message_anomaly_ratio": 0.07899253059998905
+      },
+      "val": {
+        "rows": 474714,
+        "fraction": 0.09998266625076901,
+        "timestamp_min": 1125694270,
+        "timestamp_max": 1131060239,
+        "time_range_utc": {
+          "start": "2005-09-02T20:51:10+00:00",
+          "end": "2005-11-03T23:23:59+00:00"
+        },
+        "normal_messages": 435084,
+        "anomalous_messages": 39630,
+        "message_anomaly_ratio": 0.08348184380490148
+      },
+      "test": {
+        "rows": 949555,
+        "fraction": 0.1999920808144461,
+        "timestamp_min": 1131060240,
+        "timestamp_max": 1136390405,
+        "time_range_utc": {
+          "start": "2005-11-03T23:24:00+00:00",
+          "end": "2006-01-04T16:00:05+00:00"
+        },
+        "normal_messages": 903272,
+        "anomalous_messages": 46283,
+        "message_anomaly_ratio": 0.048741779043867915
+      }
+    }
+  },
+  "window_statistics": {
+    "train": {
+      "total_windows": 33236,
+      "normal_windows": 29866,
+      "anomalous_windows": 3370,
+      "window_anomaly_ratio": 0.10139607654350705,
+      "mean_anomalous_events_per_positive_window": 77.87922848664688,
+      "dropped_trailing_messages": 94
+    },
+    "val": {
+      "total_windows": 4747,
+      "normal_windows": 4120,
+      "anomalous_windows": 627,
+      "window_anomaly_ratio": 0.13208342110806826,
+      "mean_anomalous_events_per_positive_window": 63.20574162679426,
+      "dropped_trailing_messages": 14
+    },
+    "test": {
+      "total_windows": 9495,
+      "normal_windows": 8693,
+      "anomalous_windows": 802,
+      "window_anomaly_ratio": 0.08446550816219063,
+      "mean_anomalous_events_per_positive_window": 57.69950124688279,
+      "dropped_trailing_messages": 55
+    }
+  },
+  "boundary_timestamp_tie_train_val": true,
+  "boundary_timestamp_tie_val_test": true
+}

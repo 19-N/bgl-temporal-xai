@@ -1,0 +1,786 @@
+{
+  "exploratory": true,
+  "strata": {
+    "drain": {
+      "train": {
+        "A": {
+          "windows": 33236,
+          "positive_windows": 3370,
+          "window_anomaly_ratio": 0.10139607654350705,
+          "anomalous_message_ratio": 0.07896648212781322,
+          "mixed_windows": 869
+        },
+        "B": {
+          "windows": 0,
+          "positive_windows": 0,
+          "window_anomaly_ratio": 0.0,
+          "anomalous_message_ratio": 0.0,
+          "mixed_windows": 0
+        },
+        "C": {
+          "windows": 0,
+          "positive_windows": 0,
+          "window_anomaly_ratio": 0.0,
+          "anomalous_message_ratio": 0.0,
+          "mixed_windows": 0
+        }
+      },
+      "val": {
+        "A": {
+          "windows": 4491,
+          "positive_windows": 597,
+          "window_anomaly_ratio": 0.13293253173012692,
+          "anomalous_message_ratio": 0.08539968826541974,
+          "mixed_windows": 209
+        },
+        "B": {
+          "windows": 95,
+          "positive_windows": 20,
+          "window_anomaly_ratio": 0.21052631578947367,
+          "anomalous_message_ratio": 0.0291578947368421,
+          "mixed_windows": 18
+        },
+        "C": {
+          "windows": 161,
+          "positive_windows": 10,
+          "window_anomaly_ratio": 0.062111801242236024,
+          "anomalous_message_ratio": 0.062111801242236024,
+          "mixed_windows": 0
+        }
+      },
+      "test": {
+        "A": {
+          "windows": 4545,
+          "positive_windows": 97,
+          "window_anomaly_ratio": 0.021342134213421342,
+          "anomalous_message_ratio": 0.016796479647964796,
+          "mixed_windows": 21
+        },
+        "B": {
+          "windows": 535,
+          "positive_windows": 108,
+          "window_anomaly_ratio": 0.20186915887850468,
+          "anomalous_message_ratio": 0.03930841121495327,
+          "mixed_windows": 91
+        },
+        "C": {
+          "windows": 4415,
+          "positive_windows": 597,
+          "window_anomaly_ratio": 0.13522083805209514,
+          "anomalous_message_ratio": 0.08275877689694223,
+          "mixed_windows": 224
+        }
+      }
+    },
+    "token": {
+      "train": {
+        "A": {
+          "windows": 33236,
+          "positive_windows": 3370,
+          "window_anomaly_ratio": 0.10139607654350705,
+          "anomalous_message_ratio": 0.07896648212781322,
+          "mixed_windows": 869
+        },
+        "B": {
+          "windows": 0,
+          "positive_windows": 0,
+          "window_anomaly_ratio": 0.0,
+          "anomalous_message_ratio": 0.0,
+          "mixed_windows": 0
+        },
+        "C": {
+          "windows": 0,
+          "positive_windows": 0,
+          "window_anomaly_ratio": 0.0,
+          "anomalous_message_ratio": 0.0,
+          "mixed_windows": 0
+        }
+      },
+      "val": {
+        "A": {
+          "windows": 3371,
+          "positive_windows": 519,
+          "window_anomaly_ratio": 0.15396024918421833,
+          "anomalous_message_ratio": 0.10824384455651141,
+          "mixed_windows": 152
+        },
+        "B": {
+          "windows": 239,
+          "positive_windows": 77,
+          "window_anomaly_ratio": 0.32217573221757323,
+          "anomalous_message_ratio": 0.07807531380753138,
+          "mixed_windows": 54
+        },
+        "C": {
+          "windows": 1137,
+          "positive_windows": 31,
+          "window_anomaly_ratio": 0.027264731750219876,
+          "anomalous_message_ratio": 0.011213720316622692,
+          "mixed_windows": 21
+        }
+      },
+      "test": {
+        "A": {
+          "windows": 4252,
+          "positive_windows": 93,
+          "window_anomaly_ratio": 0.02187206020696143,
+          "anomalous_message_ratio": 0.01776105362182502,
+          "mixed_windows": 17
+        },
+        "B": {
+          "windows": 490,
+          "positive_windows": 98,
+          "window_anomaly_ratio": 0.2,
+          "anomalous_message_ratio": 0.040448979591836735,
+          "mixed_windows": 81
+        },
+        "C": {
+          "windows": 4753,
+          "positive_windows": 611,
+          "window_anomaly_ratio": 0.12855038922785608,
+          "anomalous_message_ratio": 0.07730065221965074,
+          "mixed_windows": 238
+        }
+      }
+    }
+  },
+  "test_15_largest_unseen_clusters": [
+    {
+      "template": "<NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr.",
+      "count": 135090,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4323759,
+      "last_chrono_idx": 4612153
+    },
+    {
+      "template": "<NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt.",
+      "count": 135090,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4323760,
+      "last_chrono_idx": 4612154
+    },
+    {
+      "template": "ciod: Received signal <NUM>, code=<NUM>, errno=<NUM>, address=<HEX>",
+      "count": 39457,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4215458,
+      "last_chrono_idx": 4743868
+    },
+    {
+      "template": "ciod: Error reading message prefix on CioStream socket to <NUM>.<NUM>:<NUM>, <*> <*> <*> <*>",
+      "count": 28802,
+      "anomalous_count": 28802,
+      "first_chrono_idx": 4215994,
+      "last_chrono_idx": 4747415
+    },
+    {
+      "template": "Kernel detected <*> integer alignment exceptions <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX>",
+      "count": 22175,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4603184,
+      "last_chrono_idx": 4648719
+    },
+    {
+      "template": "MACHINE CHECK <*> <*> <*> <*> iar <HEX> lr <HEX>)",
+      "count": 14482,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4239034,
+      "last_chrono_idx": 4253687
+    },
+    {
+      "template": "<NUM> ddr error(s) detected and corrected on rank <NUM>, symbol <NUM> over <NUM> seconds",
+      "count": 10434,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4199282,
+      "last_chrono_idx": 4747951
+    },
+    {
+      "template": "total of <*> ddr error(s) detected and corrected over <NUM> seconds",
+      "count": 10415,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4199284,
+      "last_chrono_idx": 4747952
+    },
+    {
+      "template": "<HEX> floating point alignment exceptions",
+      "count": 10408,
+      "anomalous_count": 0,
+      "first_chrono_idx": 3903797,
+      "last_chrono_idx": 4102830
+    },
+    {
+      "template": "Error receiving packet on tree network, <*> <*> <NUM> <*> <*> <*> <NUM> (softheader=<HEX> <HEX> <HEX> <HEX>) PSR0=<HEX> PSR1=<HEX> PRXF=<HEX> PIXF=<HEX>",
+      "count": 5121,
+      "anomalous_count": 5121,
+      "first_chrono_idx": 4101954,
+      "last_chrono_idx": 4693409
+    },
+    {
+      "template": "critical input interrupt (unit=<HEX> bit=<HEX>): warning for <*> <*> wire, suppressing further interrupts of same type",
+      "count": 3546,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4199253,
+      "last_chrono_idx": 4747791
+    },
+    {
+      "template": "<NUM> torus receiver <*> input pipe error(s) (dcr <HEX>) detected and corrected over <NUM> seconds",
+      "count": 3512,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4199280,
+      "last_chrono_idx": 4747939
+    },
+    {
+      "template": "L1 DCACHE summary averages: #ofDirtyLines: <NUM> out of <NUM> #ofDirtyDblWord: <NUM> out of <NUM>",
+      "count": 3149,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4052649,
+      "last_chrono_idx": 4188734
+    },
+    {
+      "template": "<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected over <NUM> seconds",
+      "count": 3148,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4199278,
+      "last_chrono_idx": 4747941
+    },
+    {
+      "template": "<*> <HEX> <HEX> <HEX>",
+      "count": 2176,
+      "anomalous_count": 0,
+      "first_chrono_idx": 4215096,
+      "last_chrono_idx": 4746671
+    }
+  ],
+  "val_bin_unseen_tokens": {
+    "1": {
+      "top_30": [
+        {
+          "token": "/home/greeno/_dev2/_pasci2/_hyperclaw.mf.rich/run/_jag_work/raptor.dev.new3d.BGL.CXX_XL.MPI.ex:",
+          "count": 3072,
+          "type": "path"
+        },
+        {
+          "token": "IMB-MPI1.4KB_perf",
+          "count": 2560,
+          "type": "other"
+        },
+        {
+          "token": "chdir(/p/gb2/greeno/_raptor.test/)",
+          "count": 1024,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/rky-swl/MPI-PERF/IMB/perf_tests/IMB-MPI1.22MB:",
+          "count": 1024,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/rky-swl/MPI-PERF/IMB/perf_tests/IMB-MPI1.14MB:",
+          "count": 1024,
+          "type": "path"
+        },
+        {
+          "token": "chdir(/LAPACK_440d/TESTING)",
+          "count": 616,
+          "type": "path"
+        },
+        {
+          "token": "/home/yates/SWL_tests/BGL64k_SWL_tests_develop/MPI-PERF/IMB/perf_tests/IMB-MPI1.512B:",
+          "count": 512,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/rky-swl/MPI-PERF/IMB/perf_tests/IMB-MPI1.5124KB:",
+          "count": 512,
+          "type": "path"
+        },
+        {
+          "token": "Sep",
+          "count": 278,
+          "type": "other"
+        },
+        {
+          "token": "/home/dahn/tetshhot20050906/foobar_hello:",
+          "count": 128,
+          "type": "path"
+        },
+        {
+          "token": "chdir(/LAPACK_440d/BLAS)",
+          "count": 96,
+          "type": "path"
+        },
+        {
+          "token": "/home/yates/SWL_tests/BGL64k_SWL_tests_develop/MPI-PERF/IMB/perf_tests/IMB-MPI1.2MB:",
+          "count": 24,
+          "type": "path"
+        },
+        {
+          "token": "Sat",
+          "count": 20,
+          "type": "other"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/ibm-swl/functional/sppm_chkpt_mp/run/sppm",
+          "count": 18,
+          "type": "path"
+        },
+        {
+          "token": "chdir(/bglscratch/bwallen/LLNL_SWL/STREAM)",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "IMB-MPI1.2KB_func",
+          "count": 8,
+          "type": "other"
+        },
+        {
+          "token": "chdir(/home/spelce1/sppmopt716/run)",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/home/bertsch2/src/sppm_core/run/sppm:",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/home/bertsch2/src/bgl_coredump/mpi_coredump",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/ibm-swl/stability/SPPM/FlopCounters/sppm_DD_mpihpm_<NUM>:",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/ibm-swl/stability/SPPM/FlopCounters/sppm_DD_<NUM>_ctrs:",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/ibm-swl/stability/SPPM/FlopCounters/sppm_DD_ctrs_<NUM>:",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "/home/jratt/test/poll.rts:",
+          "count": 8,
+          "type": "path"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:7A:<NUM>:<NUM>:0D:<NUM>:EA:<NUM>:FE),",
+          "count": 6,
+          "type": "other"
+        },
+        {
+          "token": "/bgl/apps/swl-prep/ibm-swl/functional/MPITs_func_tests_cmc_brdes_<NUM>/mpits_parallel_dirs/VN/io/doe_mpits/test_cases/io/atallbegin_end",
+          "count": 6,
+          "type": "path"
+        },
+        {
+          "token": "R43-M1",
+          "count": 4,
+          "type": "node id"
+        },
+        {
+          "token": "R53-M0",
+          "count": 4,
+          "type": "node id"
+        },
+        {
+          "token": "R60-M0",
+          "count": 4,
+          "type": "node id"
+        },
+        {
+          "token": "R61-M0",
+          "count": 4,
+          "type": "node id"
+        },
+        {
+          "token": "R61-M1",
+          "count": 4,
+          "type": "node id"
+        }
+      ],
+      "type_shares": {
+        "IP/host": 0.0,
+        "node id": 0.0017053206002728514,
+        "path": 0.6923601637107776,
+        "number-like": 0.0,
+        "username": 0.0,
+        "other": 0.24488403819918145
+      }
+    },
+    "4": {
+      "top_30": [
+        {
+          "token": "chdir(/bgl/apps/SWL/performance/MINIBEN///<NUM>.<NUM>-<NUM>.<NUM>)",
+          "count": 11088,
+          "type": "path"
+        },
+        {
+          "token": "/home/yates//torus-latency.rts:",
+          "count": 4032,
+          "type": "path"
+        },
+        {
+          "token": "/home/yates//broadcast.rts:",
+          "count": 3120,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/SWL/performance/MINIBEN//torus-latency.rts:",
+          "count": 2464,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/linpack2/xhpl_<NUM>_no_fold:",
+          "count": 1024,
+          "type": "path"
+        },
+        {
+          "token": "/home/yates//bandwidth.rts:",
+          "count": 1008,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/SWL/performance/MINIBEN//bandwidth.rts:",
+          "count": 1008,
+          "type": "path"
+        },
+        {
+          "token": "/bgl/apps/SWL/stability/DDCMD//ddcMDbglV",
+          "count": 513,
+          "type": "path"
+        },
+        {
+          "token": "Sep",
+          "count": 4,
+          "type": "other"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:1F:E9:<NUM>:0D:<NUM>:EA:E0:<NUM>",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:1F:E9:<NUM>:0D:<NUM>:EA:E0:<NUM>@/<NUM>.<NUM>:<NUM>",
+          "count": 2,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:1F:<NUM>:<NUM>:0D:<NUM>:EA:E0:AF",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:1F:<NUM>:<NUM>:0D:<NUM>:EA:E0:AF@/<NUM>.<NUM>:<NUM>",
+          "count": 2,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:1E:<NUM>:<NUM>:0D:<NUM>:EA:E1:<NUM>",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:1E:<NUM>:<NUM>:0D:<NUM>:EA:E1:<NUM>@/<NUM>.<NUM>:<NUM>",
+          "count": 2,
+          "type": "path"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:C2:D9:<NUM>:0D:<NUM>:E9:3D:<NUM>),",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:C2:B6:<NUM>:0D:<NUM>:E9:3D:<NUM>),",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:CE:F9:<NUM>:0D:<NUM>:E9:<NUM>:<NUM>),",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:CF:AF:<NUM>:0D:<NUM>:E9:<NUM>:<NUM>),",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "R21-M1",
+          "count": 2,
+          "type": "node id"
+        },
+        {
+          "token": "mLp(FF:F2:9F:<NUM>:BB:<NUM>:<NUM>:0D:<NUM>:E9:<NUM>:A6),",
+          "count": 2,
+          "type": "other"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:CD:<NUM>:<NUM>:0D:<NUM>:E9:<NUM>:<NUM>",
+          "count": 1,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:CD:<NUM>:<NUM>:0D:<NUM>:E9:<NUM>:<NUM>@/<NUM>.<NUM>:<NUM>",
+          "count": 1,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:E2:AA:<NUM>:0D:<NUM>:E9:1D:<NUM>",
+          "count": 1,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:E2:AA:<NUM>:0D:<NUM>:E9:1D:<NUM>@/<NUM>.<NUM>:<NUM>",
+          "count": 1,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:BA:<NUM>:<NUM>:0D:<NUM>:E9:<NUM>:6B",
+          "count": 1,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:BA:<NUM>:<NUM>:0D:<NUM>:E9:<NUM>:6B@/<NUM>.<NUM>:<NUM>",
+          "count": 1,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:C6:D3:<NUM>:0D:<NUM>:E9:<NUM>:2C",
+          "count": 1,
+          "type": "other"
+        },
+        {
+          "token": "FF:F2:9F:<NUM>:C6:D3:<NUM>:0D:<NUM>:E9:<NUM>:2C@/<NUM>.<NUM>:<NUM>",
+          "count": 1,
+          "type": "path"
+        },
+        {
+          "token": "LP=FF:F2:9F:<NUM>:E6:F9:<NUM>:0D:<NUM>:E9:<NUM>:<NUM>",
+          "count": 1,
+          "type": "other"
+        }
+      ],
+      "type_shares": {
+        "IP/host": 0.0,
+        "node id": 8.170935980716591e-05,
+        "path": 0.9914205172202476,
+        "number-like": 0.0,
+        "username": 0.0,
+        "other": 0.0010213669975895738
+      }
+    }
+  },
+  "segments": {
+    "val": [
+      {
+        "bin": 1,
+        "utc_start": "2005-09-02T20:51:10+00:00",
+        "utc_end": "2005-09-12T12:41:21+00:00",
+        "rows": 47471,
+        "drain_utr": 0.00027385140401508287,
+        "window_positive_share": 0.5295358649789029,
+        "anomalous_message_ratio": 0.41998272629605443,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 2,
+        "utc_start": "2005-09-12T12:41:21+00:00",
+        "utc_end": "2005-09-20T19:07:29+00:00",
+        "rows": 47471,
+        "drain_utr": 0.00037917886709780706,
+        "window_positive_share": 0.17088607594936708,
+        "anomalous_message_ratio": 0.13290219291778138,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 3,
+        "utc_start": "2005-09-20T19:07:29+00:00",
+        "utc_end": "2005-09-20T19:38:29+00:00",
+        "rows": 47472,
+        "drain_utr": 0.0,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 4,
+        "utc_start": "2005-09-20T19:38:29+00:00",
+        "utc_end": "2005-09-28T01:43:42+00:00",
+        "rows": 47471,
+        "drain_utr": 2.106549261654484e-05,
+        "window_positive_share": 0.10993657505285412,
+        "anomalous_message_ratio": 0.020454593330665037,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 5,
+        "utc_start": "2005-09-28T01:43:42+00:00",
+        "utc_end": "2005-10-08T05:06:45+00:00",
+        "rows": 47472,
+        "drain_utr": 8.426019548365353e-05,
+        "window_positive_share": 0.22151898734177214,
+        "anomalous_message_ratio": 0.14178884395011795,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 6,
+        "utc_start": "2005-10-08T05:06:45+00:00",
+        "utc_end": "2005-10-17T11:51:59+00:00",
+        "rows": 47471,
+        "drain_utr": 0.054075119546670596,
+        "window_positive_share": 0.1160337552742616,
+        "anomalous_message_ratio": 0.060605422257799496,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 7,
+        "utc_start": "2005-10-17T11:51:59+00:00",
+        "utc_end": "2005-10-26T07:03:53+00:00",
+        "rows": 47471,
+        "drain_utr": 0.2702702702702703,
+        "window_positive_share": 0.0613107822410148,
+        "anomalous_message_ratio": 0.001032209138210697,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 8,
+        "utc_start": "2005-10-26T07:03:53+00:00",
+        "utc_end": "2005-11-03T22:34:42+00:00",
+        "rows": 47472,
+        "drain_utr": 0.02386670037074486,
+        "window_positive_share": 0.11181434599156118,
+        "anomalous_message_ratio": 0.05805527468823728,
+        "empty_message_share": 0.002696326255476913
+      },
+      {
+        "bin": 9,
+        "utc_start": "2005-11-03T22:34:42+00:00",
+        "utc_end": "2005-11-03T22:54:30+00:00",
+        "rows": 47471,
+        "drain_utr": 0.0,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "empty_message_share": 0.010785532219670957
+      },
+      {
+        "bin": 10,
+        "utc_start": "2005-11-03T22:54:30+00:00",
+        "utc_end": "2005-11-03T23:23:59+00:00",
+        "rows": 47472,
+        "drain_utr": 0.0,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "empty_message_share": 0.015588136164475902
+      }
+    ],
+    "test": [
+      {
+        "bin": 1,
+        "utc_start": "2005-11-03T23:24:00+00:00",
+        "utc_end": "2005-11-04T12:38:23+00:00",
+        "rows": 94955,
+        "drain_utr": 0.00011584434732241587,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "empty_message_share": 0.035479964193565375
+      },
+      {
+        "bin": 2,
+        "utc_start": "2005-11-04T12:38:23+00:00",
+        "utc_end": "2005-11-04T19:12:14+00:00",
+        "rows": 94956,
+        "drain_utr": 0.04650575003159358,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 1.0531193394835504e-05,
+        "empty_message_share": 0.09705547832680399
+      },
+      {
+        "bin": 3,
+        "utc_start": "2005-11-04T19:12:14+00:00",
+        "utc_end": "2005-11-08T18:16:38+00:00",
+        "rows": 94955,
+        "drain_utr": 0.06104997103891317,
+        "window_positive_share": 0.012658227848101266,
+        "anomalous_message_ratio": 0.00015796956453056711,
+        "empty_message_share": 0.08155442051498078
+      },
+      {
+        "bin": 4,
+        "utc_start": "2005-11-08T18:16:38+00:00",
+        "utc_end": "2005-11-11T07:04:01+00:00",
+        "rows": 94956,
+        "drain_utr": 0.05521504696912254,
+        "window_positive_share": 0.051633298208640675,
+        "anomalous_message_ratio": 0.04319895530561523,
+        "empty_message_share": 0.08471291966805679
+      },
+      {
+        "bin": 5,
+        "utc_start": "2005-11-11T07:04:01+00:00",
+        "utc_end": "2005-11-24T00:24:23+00:00",
+        "rows": 94955,
+        "drain_utr": 0.5057658891053657,
+        "window_positive_share": 0.2310126582278481,
+        "anomalous_message_ratio": 0.14052972460639251,
+        "empty_message_share": 0.010784055605286716
+      },
+      {
+        "bin": 6,
+        "utc_start": "2005-11-24T02:30:27+00:00",
+        "utc_end": "2005-12-01T14:40:49+00:00",
+        "rows": 94956,
+        "drain_utr": 0.8811554825392813,
+        "window_positive_share": 0.22339304531085352,
+        "anomalous_message_ratio": 0.11112515270230422,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 7,
+        "utc_start": "2005-12-01T14:40:49+00:00",
+        "utc_end": "2005-12-01T16:29:46+00:00",
+        "rows": 94955,
+        "drain_utr": 0.9968406087093886,
+        "window_positive_share": 0.0010548523206751054,
+        "anomalous_message_ratio": 9.478173871834027e-05,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 8,
+        "utc_start": "2005-12-01T16:29:46+00:00",
+        "utc_end": "2005-12-01T16:42:11+00:00",
+        "rows": 94956,
+        "drain_utr": 0.9951029950714015,
+        "window_positive_share": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 9,
+        "utc_start": "2005-12-01T16:42:11+00:00",
+        "utc_end": "2005-12-09T07:17:10+00:00",
+        "rows": 94955,
+        "drain_utr": 0.7813279974724869,
+        "window_positive_share": 0.1308016877637131,
+        "anomalous_message_ratio": 0.05541572323732294,
+        "empty_message_share": 0.0
+      },
+      {
+        "bin": 10,
+        "utc_start": "2005-12-09T07:17:10+00:00",
+        "utc_end": "2006-01-04T16:00:05+00:00",
+        "rows": 94956,
+        "drain_utr": 0.3415266017945153,
+        "window_positive_share": 0.1928345626975764,
+        "anomalous_message_ratio": 0.13688445174607186,
+        "empty_message_share": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "exploratory": true,
+  "val_bin_boundaries": [
+    {
+      "bin": 7,
+      "utc_start": "2005-10-17T11:51:59+00:00",
+      "utc_end": "2005-10-26T07:03:53+00:00"
+    }
+  ],
+  "test_bin_boundaries": [
+    {
+      "bin": 5,
+      "utc_start": "2005-11-11T07:04:01+00:00",
+      "utc_end": "2005-11-24T00:24:23+00:00"
+    },
+    {
+      "bin": 6,
+      "utc_start": "2005-11-24T02:30:27+00:00",
+      "utc_end": "2005-12-01T14:40:49+00:00"
+    },
+    {
+      "bin": 7,
+      "utc_start": "2005-12-01T14:40:49+00:00",
+      "utc_end": "2005-12-01T16:29:46+00:00"
+    },
+    {
+      "bin": 8,
+      "utc_start": "2005-12-01T16:29:46+00:00",
+      "utc_end": "2005-12-01T16:42:11+00:00"
+    },
+    {
+      "bin": 9,
+      "utc_start": "2005-12-01T16:42:11+00:00",
+      "utc_end": "2005-12-09T07:17:10+00:00"
+    }
+  ],
+  "val_unseen_clusters": [
+    {
+      "template_id": 1,
+      "template": "data cache <*> parity error detected. attempting to correct",
+      "count": 11681,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-10-17T11:51:59+00:00",
+      "last_timestamp": "2005-10-26T03:51:08+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 11681
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 11681
+        }
+      ],
+      "raw_examples": [
+        "'data cache search parity error detected. attempting to correct'",
+        "'data cache search parity error detected. attempting to correct'",
+        "'data cache search parity error detected. attempting to correct'"
+      ]
+    },
+    {
+      "template_id": 5,
+      "template": "ciod: Error loading <*> program image too big, <HEX> > <HEX>",
+      "count": 1144,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-10-21T19:20:23+00:00",
+      "last_timestamp": "2005-10-21T20:20:18+00:00",
+      "top_components": [
+        {
+          "value": "APP",
+          "count": 1144
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1144
+        }
+      ],
+      "raw_examples": [
+        "'ciod: Error loading /home/rfisher/sodscaling/flash2.noio: program image too big, 378741472 > 266076160'",
+        "'ciod: Error loading /home/rfisher/sodscaling/flash2.noio: program image too big, 378741472 > 266076160'",
+        "'ciod: Error loading /home/rfisher/sodscaling/flash2.noio: program image too big, 378741472 > 266076160'"
+      ]
+    },
+    {
+      "template_id": 4,
+      "template": "rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:<NUM>",
+      "count": 2,
+      "anomalous_count": 2,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-10-19T14:50:08+00:00",
+      "last_timestamp": "2005-10-19T14:50:08+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 2
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 2
+        }
+      ],
+      "raw_examples": [
+        "\"rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:131\"",
+        "\"rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:131\""
+      ]
+    },
+    {
+      "template_id": 2,
+      "template": "ddr: redundant bit steering failed, sequencer timeout",
+      "count": 1,
+      "anomalous_count": 1,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-10-18T07:43:02+00:00",
+      "last_timestamp": "2005-10-18T07:43:02+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 1
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1
+        }
+      ],
+      "raw_examples": [
+        "'ddr: redundant bit steering failed, sequencer timeout'"
+      ]
+    },
+    {
+      "template_id": 3,
+      "template": "ddrSize == <NUM>*<NUM>*<NUM> || ddrSize == <NUM>*<NUM>*<NUM>",
+      "count": 1,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-10-19T14:47:33+00:00",
+      "last_timestamp": "2005-10-19T14:47:33+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 1
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1
+        }
+      ],
+      "raw_examples": [
+        "'ddrSize == 256*1024*1024 || ddrSize == 512*1024*1024'"
+      ]
+    },
+    {
+      "template_id": 6,
+      "template": "L3 major internal error",
+      "count": 1,
+      "anomalous_count": 1,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-10-23T18:42:00+00:00",
+      "last_timestamp": "2005-10-23T18:42:00+00:00",
+      "top_components": [
+        {
+          "value": "MMCS",
+          "count": 1
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1
+        }
+      ],
+      "raw_examples": [
+        "'L3 major internal error'"
+      ]
+    }
+  ],
+  "test_unseen_clusters": [
+    {
+      "template_id": 105,
+      "template": "<NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr.",
+      "count": 135090,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-12-01T14:34:45+00:00",
+      "last_timestamp": "2005-12-04T15:05:25+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 135090
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 135090
+        }
+      ],
+      "raw_examples": [
+        "'0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.'",
+        "'0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.'",
+        "'0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.'"
+      ]
+    },
+    {
+      "template_id": 106,
+      "template": "<NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt.",
+      "count": 135090,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-12-01T14:34:45+00:00",
+      "last_timestamp": "2005-12-04T15:05:25+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 135090
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 135090
+        }
+      ],
+      "raw_examples": [
+        "'10732 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.'",
+        "'10730 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.'",
+        "'10736 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.'"
+      ]
+    },
+    {
+      "template_id": 66,
+      "template": "ciod: Received signal <NUM>, code=<NUM>, errno=<NUM>, address=<HEX>",
+      "count": 39456,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-17T13:14:17+00:00",
+      "last_timestamp": "2005-12-02T20:32:38+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 39456
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 39456
+        }
+      ],
+      "raw_examples": [
+        "'ciod: Received signal 15, code=0, errno=0, address=0x000001b0'",
+        "'ciod: Received signal 15, code=0, errno=0, address=0x000001b0'",
+        "'ciod: Received signal 15, code=0, errno=0, address=0x000001b0'"
+      ]
+    },
+    {
+      "template_id": 115,
+      "template": "Kernel detected <*> integer alignment exceptions <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <HEX>",
+      "count": 22175,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-12-03T19:31:07+00:00",
+      "last_timestamp": "2005-12-07T04:28:09+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 22175
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 22175
+        }
+      ],
+      "raw_examples": [
+        "'Kernel detected 50855390 integer alignment exceptions (50855383) iar 0x0023f108, dear 0x1feaa260 (50855384) iar 0x00265564, dear 0x1feaa1c0 (50855385) iar 0x00265574, dear 0x1feaa1e0 (50855386) iar 0x00265578, dear 0x1feaa200 (50855387) iar 0x00265588, dear 0x1feaa220 (50855388) iar 0x0026558c, dear 0x1feaa240 (50855389) iar 0x00265594, dear 0x1feaa260 (50855390) iar 0x00265598, dear 0x1feaa280'",
+        "'Kernel detected 41556117 integer alignment exceptions (41556110) iar 0x0023f108, dear 0x1feaa260 (41556111) iar 0x0023efec, dear 0x009c14c0 (41556112) iar 0x0023eff4, dear 0x009c14e0 (41556113) iar 0x0023effc, dear 0x009c1500 (41556114) iar 0x0023f004, dear 0x009c1520 (41556115) iar 0x0023f00c, dear 0x009c1540 (41556116) iar 0x0023f014, dear 0x009c1560 (41556117) iar 0x0023f01c, dear 0x009c1580'",
+        "'Kernel detected 51684585 integer alignment exceptions (51684578) iar 0x0023f100, dear 0x00a91c40 (51684579) iar 0x0023f108, dear 0x00a91c60 (51684580) iar 0x0023f0e0, dear 0x00a91da0 (51684581) iar 0x0023f0e8, dear 0x00a91dc0 (51684582) iar 0x0023f0f0, dear 0x00a91de0 (51684583) iar 0x0023f0f8, dear 0x00a91e00 (51684584) iar 0x0023f100, dear 0x00a91e20 (51684585) iar 0x0023f108, dear 0x00a91e40'"
+      ]
+    },
+    {
+      "template_id": 71,
+      "template": "ciod: Error reading message prefix on CioStream socket to <NUM>.<NUM>:<NUM>, <*> <*> <*> <*>",
+      "count": 18089,
+      "anomalous_count": 18089,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-11-17T13:33:24+00:00",
+      "last_timestamp": "2005-12-09T01:58:08+00:00",
+      "top_components": [
+        {
+          "value": "APP",
+          "count": 18089
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 18089
+        }
+      ],
+      "raw_examples": [
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43572, Link has been severed'",
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43568, Link has been severed'",
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:43589, Link has been severed'"
+      ]
+    },
+    {
+      "template_id": 94,
+      "template": "MACHINE CHECK <*> <*> <*> <*> iar <HEX> lr <HEX>)",
+      "count": 14482,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-21T14:40:44+00:00",
+      "last_timestamp": "2005-11-21T15:23:15+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 14482
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 14482
+        }
+      ],
+      "raw_examples": [
+        "'MACHINE CHECK PLB write IRQ (mc=1b08x iar 0x00000000 lr 0xc00f837c)'",
+        "'MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)'",
+        "'MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)'"
+      ]
+    },
+    {
+      "template_id": 15,
+      "template": "<NUM> ddr error(s) detected and corrected on rank <NUM>, symbol <NUM> over <NUM> seconds",
+      "count": 4032,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-15T13:19:07+00:00",
+      "last_timestamp": "2005-12-09T07:17:10+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 4032
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 4032
+        }
+      ],
+      "raw_examples": [
+        "'1 ddr error(s) detected and corrected on rank 0, symbol 33 over 389 seconds'",
+        "'5 ddr error(s) detected and corrected on rank 0, symbol 26 over 390 seconds'",
+        "'134 ddr error(s) detected and corrected on rank 0, symbol 3 over 417 seconds'"
+      ]
+    },
+    {
+      "template_id": 16,
+      "template": "total of <*> ddr error(s) detected and corrected over <NUM> seconds",
+      "count": 4032,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-15T13:19:07+00:00",
+      "last_timestamp": "2005-12-09T07:17:10+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 4032
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 4032
+        }
+      ],
+      "raw_examples": [
+        "'total of 1 ddr error(s) detected and corrected over 389 seconds'",
+        "'total of 5 ddr error(s) detected and corrected over 390 seconds'",
+        "'total of 134 ddr error(s) detected and corrected over 417 seconds'"
+      ]
+    },
+    {
+      "template_id": 9,
+      "template": "Error receiving packet on tree network, expecting type <NUM> instead of type <NUM> (softheader=<HEX> <HEX> <HEX> <HEX>) PSR0=<HEX> PSR1=<HEX> PRXF=<HEX> PIXF=<HEX>",
+      "count": 3072,
+      "anomalous_count": 3072,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-11-15T02:25:40+00:00",
+      "last_timestamp": "2005-11-16T20:37:28+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 3072
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 3072
+        }
+      ],
+      "raw_examples": [
+        "'Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007'",
+        "'Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007'",
+        "'Error receiving packet on tree network, expecting type 57 instead of type 3 (softheader=00ce22e8 e6200003 00000002 00000000) PSR0=00001f01 PSR1=00000000 PRXF=00000002 PIXF=00000007'"
+      ]
+    },
+    {
+      "template_id": 12,
+      "template": "critical input interrupt (unit=<HEX> bit=<HEX>): warning for <*> <*> wire, suppressing further interrupts of same type",
+      "count": 2923,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-15T13:12:36+00:00",
+      "last_timestamp": "2005-12-09T06:47:35+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 2923
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 2923
+        }
+      ],
+      "raw_examples": [
+        "'critical input interrupt (unit=0x0b bit=0x0a): warning for torus z+ wire, suppressing further interrupts of same type'",
+        "'critical input interrupt (unit=0x0b bit=0x0a): warning for torus z+ wire, suppressing further interrupts of same type'",
+        "'critical input interrupt (unit=0x0b bit=0x17): warning for tree C1 wire, suppressing further interrupts of same type'"
+      ]
+    },
+    {
+      "template_id": 95,
+      "template": "ciod: Error reading message prefix on CioStream socket to <NUM>.<NUM>:<NUM>, Connection timed out",
+      "count": 1991,
+      "anomalous_count": 1991,
+      "share_anomalous": 1.0,
+      "first_timestamp": "2005-11-21T19:06:58+00:00",
+      "last_timestamp": "2005-11-21T23:01:06+00:00",
+      "top_components": [
+        {
+          "value": "APP",
+          "count": 1991
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1991
+        }
+      ],
+      "raw_examples": [
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41739, Connection timed out'",
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:42146, Connection timed out'",
+        "'ciod: Error reading message prefix on CioStream socket to 172.16.96.116:41648, Connection timed out'"
+      ]
+    },
+    {
+      "template_id": 14,
+      "template": "<NUM> torus receiver <*> input pipe error(s) (dcr <HEX>) detected and corrected over <NUM> seconds",
+      "count": 1809,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-15T13:18:53+00:00",
+      "last_timestamp": "2005-12-09T07:17:09+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 1809
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 1809
+        }
+      ],
+      "raw_examples": [
+        "'8 torus receiver z+ input pipe error(s) (dcr 0x02f0) detected and corrected over 389 seconds'",
+        "'1 torus receiver y+ input pipe error(s) (dcr 0x02ee) detected and corrected over 389 seconds'",
+        "'1 torus receiver z+ input pipe error(s) (dcr 0x02f0) detected and corrected over 417 seconds'"
+      ]
+    },
+    {
+      "template_id": 65,
+      "template": "<*> <HEX> <HEX> <HEX>",
+      "count": 1536,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-17T12:22:39+00:00",
+      "last_timestamp": "2005-12-07T01:47:43+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 1536
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1536
+        }
+      ],
+      "raw_examples": [
+        "'fpr0=0xffffffff ffffffff ffffffff ffffffff'",
+        "'fpr1=0xffffffff ffffffff ffffffff ffffffff'",
+        "'fpr2=0xffffffff ffffffff ffffffff ffffffff'"
+      ]
+    },
+    {
+      "template_id": 13,
+      "template": "<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected over <NUM> seconds",
+      "count": 1259,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-15T13:18:52+00:00",
+      "last_timestamp": "2005-12-09T07:17:09+00:00",
+      "top_components": [
+        {
+          "value": "KERNEL",
+          "count": 1259
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "INFO",
+          "count": 1259
+        }
+      ],
+      "raw_examples": [
+        "'2 tree receiver 0 in re-synch state event(s) (dcr 0x01bc) detected over 388 seconds'",
+        "'1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 389 seconds'",
+        "'6 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 390 seconds'"
+      ]
+    },
+    {
+      "template_id": 93,
+      "template": "ciod: Error loading -mode VN: invalid or missing program image, No such file or directory",
+      "count": 1024,
+      "anomalous_count": 0,
+      "share_anomalous": 0.0,
+      "first_timestamp": "2005-11-18T19:13:12+00:00",
+      "last_timestamp": "2005-11-18T19:15:09+00:00",
+      "top_components": [
+        {
+          "value": "APP",
+          "count": 1024
+        }
+      ],
+      "top_levels": [
+        {
+          "value": "FATAL",
+          "count": 1024
+        }
+      ],
+      "raw_examples": [
+        "'ciod: Error loading -mode VN: invalid or missing program image, No such file or directory'",
+        "'ciod: Error loading -mode VN: invalid or missing program image, No such file or directory'",
+        "'ciod: Error loading -mode VN: invalid or missing program image, No such file or directory'"
+      ]
+    }
+  ],
+  "test_seen_unseen_breakdown": {
+    "unseen": {
+      "component": [
+        {
+          "value": "KERNEL",
+          "count": 405659
+        },
+        {
+          "value": "APP",
+          "count": 34017
+        },
+        {
+          "value": "MONITOR",
+          "count": 1676
+        },
+        {
+          "value": "HARDWARE",
+          "count": 819
+        },
+        {
+          "value": "DISCOVERY",
+          "count": 598
+        },
+        {
+          "value": "MMCS",
+          "count": 118
+        },
+        {
+          "value": "BGLMASTER",
+          "count": 31
+        },
+        {
+          "value": "a",
+          "count": 4
+        },
+        {
+          "value": "0",
+          "count": 4
+        },
+        {
+          "value": "LINKCARD",
+          "count": 2
+        }
+      ],
+      "level": [
+        {
+          "value": "INFO",
+          "count": 395025
+        },
+        {
+          "value": "FATAL",
+          "count": 45318
+        },
+        {
+          "value": "FAILURE",
+          "count": 1660
+        },
+        {
+          "value": "WARNING",
+          "count": 819
+        },
+        {
+          "value": "ERROR",
+          "count": 82
+        },
+        {
+          "value": "SEVERE",
+          "count": 16
+        },
+        {
+          "value": "single",
+          "count": 4
+        },
+        {
+          "value": "microseconds",
+          "count": 4
+        },
+        {
+          "value": "0x00544eb8,",
+          "count": 2
+        }
+      ]
+    },
+    "seen": {
+      "component": [
+        {
+          "value": "KERNEL",
+          "count": 472249
+        },
+        {
+          "value": "APP",
+          "count": 29171
+        },
+        {
+          "value": "DISCOVERY",
+          "count": 4506
+        },
+        {
+          "value": "HARDWARE",
+          "count": 341
+        },
+        {
+          "value": "MMCS",
+          "count": 189
+        },
+        {
+          "value": "FATAL",
+          "count": 75
+        },
+        {
+          "value": "CMCS",
+          "count": 63
+        },
+        {
+          "value": "BGLMASTER",
+          "count": 23
+        },
+        {
+          "value": "LINKCARD",
+          "count": 8
+        }
+      ],
+      "level": [
+        {
+          "value": "INFO",
+          "count": 460680
+        },
+        {
+          "value": "FATAL",
+          "count": 42160
+        },
+        {
+          "value": "WARNING",
+          "count": 1393
+        },
+        {
+          "value": "ERROR",
+          "count": 1178
+        },
+        {
+          "value": "SEVERE",
+          "count": 1120
+        },
+        {
+          "value": "Kill",
+          "count": 75
+        },
+        {
+          "value": "FAILURE",
+          "count": 19
+        }
+      ]
+    }
+  },
+  "unseen_token_overlap": {
+    "val": {
+      "messages_with_nearest_train_template": 12830,
+      "mean_token_overlap_jaccard": 0.32132298620759764,
+      "median_token_overlap_jaccard": 0.2727272727272727,
+      "share_nearest_overlap_ge_0_5_variant_heuristic": 0.08916601714731098,
+      "interpretation": "mostly new message types"
+    },
+    "test": {
+      "messages_with_nearest_train_template": 395033,
+      "mean_token_overlap_jaccard": 0.19094389554962932,
+      "median_token_overlap_jaccard": 0.13793103448275862,
+      "share_nearest_overlap_ge_0_5_variant_heuristic": 0.09284287641791951,
+      "interpretation": "mostly new message types"
+    }
+  },
+  "window_stratification": {
+    "train": {
+      "A": {
+        "windows": 33236,
+        "positive_windows": 3370,
+        "window_anomaly_ratio": 0.10139607654350705,
+        "anomalous_message_ratio": 0.07896648212781322,
+        "mixed_windows": 30735,
+        "descriptive_lookup": {
+          "precision": 0.9999884569656441,
+          "recall": 0.990249682800349,
+          "f1": 0.9950952426533932
+        }
+      },
+      "B": {
+        "windows": 0,
+        "positive_windows": 0,
+        "window_anomaly_ratio": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "mixed_windows": 0,
+        "descriptive_lookup": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "C": {
+        "windows": 0,
+        "positive_windows": 0,
+        "window_anomaly_ratio": 0.0,
+        "anomalous_message_ratio": 0.0,
+        "mixed_windows": 0,
+        "descriptive_lookup": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "val": {
+      "A": {
+        "windows": 3371,
+        "positive_windows": 519,
+        "window_anomaly_ratio": 0.15396024918421833,
+        "anomalous_message_ratio": 0.10824384455651141,
+        "mixed_windows": 3004,
+        "descriptive_lookup": {
+          "precision": 1.0,
+          "recall": 0.9979993970785717,
+          "f1": 0.9989986969343667
+        }
+      },
+      "B": {
+        "windows": 239,
+        "positive_windows": 77,
+        "window_anomaly_ratio": 0.32217573221757323,
+        "anomalous_message_ratio": 0.07807531380753138,
+        "mixed_windows": 216,
+        "descriptive_lookup": {
+          "precision": 1.0,
+          "recall": 0.9780278670953912,
+          "f1": 0.9888918992143051
+        }
+      },
+      "C": {
+        "windows": 1137,
+        "positive_windows": 31,
+        "window_anomaly_ratio": 0.027264731750219876,
+        "anomalous_message_ratio": 0.011213720316622692,
+        "mixed_windows": 1127,
+        "descriptive_lookup": {
+          "precision": 0.9963235294117647,
+          "recall": 0.21254901960784314,
+          "f1": 0.35035552682611504
+        }
+      }
+    },
+    "test": {
+      "A": {
+        "windows": 4252,
+        "positive_windows": 93,
+        "window_anomaly_ratio": 0.02187206020696143,
+        "anomalous_message_ratio": 0.01776105362182502,
+        "mixed_windows": 4176,
+        "descriptive_lookup": {
+          "precision": 1.0,
+          "recall": 0.9994703389830508,
+          "f1": 0.9997350993377483
+        }
+      },
+      "B": {
+        "windows": 490,
+        "positive_windows": 98,
+        "window_anomaly_ratio": 0.2,
+        "anomalous_message_ratio": 0.040448979591836735,
+        "mixed_windows": 473,
+        "descriptive_lookup": {
+          "precision": 1.0,
+          "recall": 0.6881937436932392,
+          "f1": 0.8153018529587568
+        }
+      },
+      "C": {
+        "windows": 4753,
+        "positive_windows": 611,
+        "window_anomaly_ratio": 0.12855038922785608,
+        "anomalous_message_ratio": 0.07730065221965074,
+        "mixed_windows": 4380,
+        "descriptive_lookup": {
+          "precision": 1.0,
+          "recall": 0.010424321602569337,
+          "f1": 0.020633552418920377
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+variant,seed,stratum,top1_count,unseen_top1_count,unseen_top1_share,mixed_positive_count,status
+ID,42,A,21,0,0.0,21,too few positives
+ID,42,B,91,26,0.2857142857142857,91,
+ID,42,C,224,136,0.6071428571428571,224,
+ID,43,A,21,0,0.0,21,too few positives
+ID,43,B,91,30,0.32967032967032966,91,
+ID,43,C,224,146,0.6517857142857143,224,
+ID,44,A,21,0,0.0,21,too few positives
+ID,44,B,91,20,0.21978021978021978,91,
+ID,44,C,224,135,0.6026785714285714,224,

@@ -1,0 +1,23 @@
+{
+  "train": {
+    "count": 869,
+    "mean_anomalous_runs": 14.104718066743382,
+    "median_anomalous_runs": 2.0,
+    "p90_anomalous_runs": 46.0,
+    "share_exactly_one_run": 0.35558112773302647
+  },
+  "val": {
+    "count": 227,
+    "mean_anomalous_runs": 1.933920704845815,
+    "median_anomalous_runs": 1.0,
+    "p90_anomalous_runs": 3.0,
+    "share_exactly_one_run": 0.6916299559471366
+  },
+  "test": {
+    "count": 336,
+    "mean_anomalous_runs": 6.065476190476191,
+    "median_anomalous_runs": 1.0,
+    "p90_anomalous_runs": 24.0,
+    "share_exactly_one_run": 0.5297619047619048
+  }
+}

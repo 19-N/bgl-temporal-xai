@@ -1,0 +1,52 @@
+{
+  "0.4": {
+    "threshold": 0.4,
+    "n_templates": 266,
+    "runtime_seconds": 48.027613162994385,
+    "val": {
+      "all_events": 474714,
+      "unseen_events_including_empty": 16566,
+      "utr_events_including_empty": 0.034896801021246475,
+      "unseen_events_excluding_empty": 16566,
+      "utr_events_excluding_empty": 0.034998542255574284
+    },
+    "test": {
+      "all_events": 949555,
+      "unseen_events_including_empty": 442930,
+      "utr_events_including_empty": 0.4664606052308713,
+      "unseen_events_excluding_empty": 442930,
+      "utr_events_excluding_empty": 0.4813629833137352
+    }
+  },
+  "0.5": {
+    "threshold": 0.5,
+    "n_templates": 268,
+    "val": {
+      "utr_events_including_empty": 0.034896801021246475,
+      "utr_events_excluding_empty": 0.034998542255574284
+    },
+    "test": {
+      "utr_events_including_empty": 0.4664606052308713,
+      "utr_events_excluding_empty": 0.4813629833137352
+    }
+  },
+  "0.6": {
+    "threshold": 0.6,
+    "n_templates": 284,
+    "runtime_seconds": 48.29511094093323,
+    "val": {
+      "all_events": 474714,
+      "unseen_events_including_empty": 16566,
+      "utr_events_including_empty": 0.034896801021246475,
+      "unseen_events_excluding_empty": 16566,
+      "utr_events_excluding_empty": 0.034998542255574284
+    },
+    "test": {
+      "all_events": 949555,
+      "unseen_events_including_empty": 442930,
+      "utr_events_including_empty": 0.4664606052308713,
+      "unseen_events_excluding_empty": 442930,
+      "utr_events_excluding_empty": 0.4813629833137352
+    }
+  }
+}

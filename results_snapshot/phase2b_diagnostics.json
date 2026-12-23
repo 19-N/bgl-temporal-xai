@@ -1,0 +1,909 @@
+{
+  "phase": "2b",
+  "exploratory": true,
+  "drain3_version": "0.9.11",
+  "sensitivity": {
+    "0.4": {
+      "threshold": 0.4,
+      "miner_drain_sim_th_at_fit": 0.4,
+      "n_templates": 266,
+      "runtime_seconds": 59.09434413909912,
+      "val": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      },
+      "test": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      }
+    },
+    "0.5": {
+      "threshold": 0.5,
+      "miner_drain_sim_th_at_fit": 0.5,
+      "n_templates": 268,
+      "runtime_seconds": 59.27900576591492,
+      "val": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      },
+      "test": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      }
+    },
+    "0.6": {
+      "threshold": 0.6,
+      "miner_drain_sim_th_at_fit": 0.6,
+      "n_templates": 284,
+      "runtime_seconds": 59.968180894851685,
+      "val": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      },
+      "test": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      }
+    }
+  },
+  "sensitivity_symmetric_diffs": {
+    "0.4_vs_0.5": {
+      "val": 0,
+      "test": 0
+    },
+    "0.5_vs_0.6": {
+      "val": 0,
+      "test": 0
+    }
+  },
+  "parser_independent_novelty": {
+    "train_vocab_size": 8795,
+    "train_full_masked_strings": 14196,
+    "splits": {
+      "train": {
+        "share_message_unseen_token": 0.0,
+        "share_full_masked_string_unseen": 0.0,
+        "mean_fraction_unseen_tokens": 0.0,
+        "bins": [
+          {
+            "bin": 1,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 2,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 3,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 4,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 5,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 6,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 7,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 8,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 9,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 10,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 11,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 12,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 13,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 14,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 15,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 16,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 17,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 18,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 19,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 20,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 21,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 22,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 23,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 24,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 25,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 26,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 27,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 28,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 29,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 30,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 31,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 32,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 33,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 34,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 35,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 36,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 37,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 38,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 39,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 40,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 41,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 42,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 43,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 44,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 45,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 46,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 47,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 48,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 49,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 50,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 51,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 52,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 53,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 54,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 55,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 56,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 57,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 58,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 59,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 60,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 61,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 62,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 63,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 64,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 65,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 66,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 67,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 68,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 69,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 70,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 71,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 72,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 73,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 74,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 75,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 76,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 77,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 78,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 79,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 80,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 81,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 82,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 83,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 84,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 85,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 86,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 87,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 88,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 89,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 90,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 91,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 92,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 93,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 94,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 95,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 96,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 97,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 98,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 99,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          },
+          {
+            "bin": 100,
+            "share_message_unseen_token": 0.0,
+            "share_full_masked_string_unseen": 0.0,
+            "mean_fraction_unseen_tokens": 0.0
+          }
+        ]
+      },
+      "val": {
+        "share_message_unseen_token": 0.24131371731189727,
+        "share_full_masked_string_unseen": 0.24336969206722364,
+        "mean_fraction_unseen_tokens": 0.02990561178888545,
+        "bins": [
+          {
+            "bin": 1,
+            "share_message_unseen_token": 0.24202144467148365,
+            "share_full_masked_string_unseen": 0.24271660592782962,
+            "mean_fraction_unseen_tokens": 0.02302219498346996
+          },
+          {
+            "bin": 2,
+            "share_message_unseen_token": 0.10882433485707063,
+            "share_full_masked_string_unseen": 0.10932990667986771,
+            "mean_fraction_unseen_tokens": 0.011473961674610494
+          },
+          {
+            "bin": 3,
+            "share_message_unseen_token": 0.06167846309403438,
+            "share_full_masked_string_unseen": 0.06169952814290529,
+            "mean_fraction_unseen_tokens": 0.00391585974245226
+          },
+          {
+            "bin": 4,
+            "share_message_unseen_token": 0.5135345790061301,
+            "share_full_masked_string_unseen": 0.5135767099913632,
+            "mean_fraction_unseen_tokens": 0.04647361949283123
+          },
+          {
+            "bin": 5,
+            "share_message_unseen_token": 0.34140124705089314,
+            "share_full_masked_string_unseen": 0.34154870239298957,
+            "mean_fraction_unseen_tokens": 0.03560053445038279
+          },
+          {
+            "bin": 6,
+            "share_message_unseen_token": 0.35788165406248024,
+            "share_full_masked_string_unseen": 0.37142676581491857,
+            "mean_fraction_unseen_tokens": 0.0461576630029475
+          },
+          {
+            "bin": 7,
+            "share_message_unseen_token": 0.5610372648564387,
+            "share_full_masked_string_unseen": 0.5610583303490552,
+            "mean_fraction_unseen_tokens": 0.1120102338215542
+          },
+          {
+            "bin": 8,
+            "share_message_unseen_token": 0.22665992585102798,
+            "share_full_masked_string_unseen": 0.23224216380182003,
+            "mean_fraction_unseen_tokens": 0.02039014273278682
+          },
+          {
+            "bin": 9,
+            "share_message_unseen_token": 4.213098523308968e-05,
+            "share_full_masked_string_unseen": 4.213098523308968e-05,
+            "mean_fraction_unseen_tokens": 5.26637315413621e-06
+          },
+          {
+            "bin": 10,
+            "share_message_unseen_token": 6.319514661274014e-05,
+            "share_full_masked_string_unseen": 6.319514661274014e-05,
+            "mean_fraction_unseen_tokens": 7.899393326592518e-06
+          }
+        ]
+      },
+      "test": {
+        "share_message_unseen_token": 0.501427510781366,
+        "share_full_masked_string_unseen": 0.513585837576549,
+        "mean_fraction_unseen_tokens": 0.19203938403671963,
+        "bins": [
+          {
+            "bin": 1,
+            "share_message_unseen_token": 0.001695539992628087,
+            "share_full_masked_string_unseen": 0.001695539992628087,
+            "mean_fraction_unseen_tokens": 0.00017533253961035542
+          },
+          {
+            "bin": 2,
+            "share_message_unseen_token": 0.0006739963772694722,
+            "share_full_masked_string_unseen": 0.04717974640886305,
+            "mean_fraction_unseen_tokens": 7.973617856089737e-05
+          },
+          {
+            "bin": 3,
+            "share_message_unseen_token": 0.04847559370228003,
+            "share_full_masked_string_unseen": 0.09277025959665104,
+            "mean_fraction_unseen_tokens": 0.01055635720849714
+          },
+          {
+            "bin": 4,
+            "share_message_unseen_token": 0.042135304772736845,
+            "share_full_masked_string_unseen": 0.061017734529676904,
+            "mean_fraction_unseen_tokens": 0.010785810669288555
+          },
+          {
+            "bin": 5,
+            "share_message_unseen_token": 0.6322995102943499,
+            "share_full_masked_string_unseen": 0.6324996050760887,
+            "mean_fraction_unseen_tokens": 0.21261335004652143
+          },
+          {
+            "bin": 6,
+            "share_message_unseen_token": 0.9176776612325709,
+            "share_full_masked_string_unseen": 0.9178040355533089,
+            "mean_fraction_unseen_tokens": 0.42379905505873733
+          },
+          {
+            "bin": 7,
+            "share_message_unseen_token": 0.9968406087093886,
+            "share_full_masked_string_unseen": 0.9968406087093886,
+            "mean_fraction_unseen_tokens": 0.4856964936227481
+          },
+          {
+            "bin": 8,
+            "share_message_unseen_token": 0.9951029950714015,
+            "share_full_masked_string_unseen": 0.9951029950714015,
+            "mean_fraction_unseen_tokens": 0.4847520896668659
+          },
+          {
+            "bin": 9,
+            "share_message_unseen_token": 0.8104681164762256,
+            "share_full_masked_string_unseen": 0.8167342425359381,
+            "mean_fraction_unseen_tokens": 0.23049924422065837
+          },
+          {
+            "bin": 10,
+            "share_message_unseen_token": 0.5689055983824087,
+            "share_full_masked_string_unseen": 0.5742133198534057,
+            "mean_fraction_unseen_tokens": 0.06143615362187648
+          }
+        ]
+      }
+    }
+  },
+  "train_rematch_failures": {
+    "train_messages": 3323694,
+    "failed_matches": 3693,
+    "failed_match_rate": 0.0011111131169114846,
+    "examples": [
+      {
+        "chrono_idx": 1579028,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579029,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579030,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579031,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579032,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579033,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579034,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579035,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579037,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      },
+      {
+        "chrono_idx": 1579038,
+        "raw_content": "''",
+        "original_template_id": -2,
+        "match_template_id": -2
+      }
+    ],
+    "top_original_templates": [
+      {
+        "template": "EMPTY",
+        "count": 3693
+      }
+    ]
+  },
+  "match_strategy_sensitivity": {
+    "val": {
+      "never": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      },
+      "fallback": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      },
+      "always": {
+        "unseen_count": 16566,
+        "utr_events": 0.034896801021246475
+      }
+    },
+    "test": {
+      "never": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      },
+      "fallback": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      },
+      "always": {
+        "unseen_count": 442930,
+        "utr_events": 0.4664606052308713
+      }
+    }
+  }
+}

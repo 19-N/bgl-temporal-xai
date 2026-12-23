@@ -1,0 +1,273 @@
+{
+  "results": [
+    {
+      "split": "train",
+      "window_size": 20,
+      "total_windows": 166184,
+      "positive_windows": 14955,
+      "window_anomaly_ratio": 0.08999061281471141,
+      "mean_anomalous_messages_per_positive_window": 17.554864593781343,
+      "mean_anomalous_fraction_per_positive_window": 0.8777432296890673,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.834704112337011,
+      "expected_random_guess_hr1_positive_windows": 0.8777432296890673,
+      "expected_random_guess_hr3_positive_windows": 0.9329913717761471,
+      "mixed_windows_below_50_percent": 2038,
+      "dropped_trailing_messages": 14
+    },
+    {
+      "split": "val",
+      "window_size": 20,
+      "total_windows": 23735,
+      "positive_windows": 2303,
+      "window_anomaly_ratio": 0.09702970297029703,
+      "mean_anomalous_messages_per_positive_window": 17.20798957881025,
+      "mean_anomalous_fraction_per_positive_window": 0.8603994789405124,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.8575770733825445,
+      "expected_random_guess_hr1_positive_windows": 0.8603994789405124,
+      "expected_random_guess_hr3_positive_windows": 0.9007450236533583,
+      "mixed_windows_below_50_percent": 324,
+      "dropped_trailing_messages": 14
+    },
+    {
+      "split": "test",
+      "window_size": 20,
+      "total_windows": 47477,
+      "positive_windows": 3010,
+      "window_anomaly_ratio": 0.06339911957368831,
+      "mean_anomalous_messages_per_positive_window": 15.37375415282392,
+      "mean_anomalous_fraction_per_positive_window": 0.768687707641196,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.7740863787375415,
+      "expected_random_guess_hr1_positive_windows": 0.768687707641196,
+      "expected_random_guess_hr3_positive_windows": 0.8818829049367605,
+      "mixed_windows_below_50_percent": 598,
+      "dropped_trailing_messages": 15
+    },
+    {
+      "split": "train",
+      "window_size": 50,
+      "total_windows": 66473,
+      "positive_windows": 6346,
+      "window_anomaly_ratio": 0.0954673326012065,
+      "mean_anomalous_messages_per_positive_window": 41.365111881500155,
+      "mean_anomalous_fraction_per_positive_window": 0.8273022376300031,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.7894736842105263,
+      "expected_random_guess_hr1_positive_windows": 0.8273022376300031,
+      "expected_random_guess_hr3_positive_windows": 0.8836770068884787,
+      "mixed_windows_below_50_percent": 1247,
+      "dropped_trailing_messages": 44
+    },
+    {
+      "split": "val",
+      "window_size": 50,
+      "total_windows": 9494,
+      "positive_windows": 1072,
+      "window_anomaly_ratio": 0.11291341900147461,
+      "mean_anomalous_messages_per_positive_window": 36.968283582089555,
+      "mean_anomalous_fraction_per_positive_window": 0.739365671641791,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.7350746268656716,
+      "expected_random_guess_hr1_positive_windows": 0.739365671641791,
+      "expected_random_guess_hr3_positive_windows": 0.7936359179865976,
+      "mixed_windows_below_50_percent": 281,
+      "dropped_trailing_messages": 14
+    },
+    {
+      "split": "test",
+      "window_size": 50,
+      "total_windows": 18991,
+      "positive_windows": 1384,
+      "window_anomaly_ratio": 0.07287662577010162,
+      "mean_anomalous_messages_per_positive_window": 33.4378612716763,
+      "mean_anomalous_fraction_per_positive_window": 0.668757225433526,
+      "median_anomalous_fraction_positive_windows": 0.86,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.6813583815028902,
+      "expected_random_guess_hr1_positive_windows": 0.668757225433526,
+      "expected_random_guess_hr3_positive_windows": 0.7874380677126341,
+      "mixed_windows_below_50_percent": 423,
+      "dropped_trailing_messages": 5
+    },
+    {
+      "split": "train",
+      "window_size": 100,
+      "total_windows": 33236,
+      "positive_windows": 3370,
+      "window_anomaly_ratio": 0.10139607654350705,
+      "mean_anomalous_messages_per_positive_window": 77.87922848664688,
+      "mean_anomalous_fraction_per_positive_window": 0.7787922848664688,
+      "median_anomalous_fraction_positive_windows": 1.0,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.7421364985163205,
+      "expected_random_guess_hr1_positive_windows": 0.7787922848664688,
+      "expected_random_guess_hr3_positive_windows": 0.8379114416740528,
+      "mixed_windows_below_50_percent": 846,
+      "dropped_trailing_messages": 94
+    },
+    {
+      "split": "val",
+      "window_size": 100,
+      "total_windows": 4747,
+      "positive_windows": 627,
+      "window_anomaly_ratio": 0.13208342110806826,
+      "mean_anomalous_messages_per_positive_window": 63.20574162679426,
+      "mean_anomalous_fraction_per_positive_window": 0.6320574162679427,
+      "median_anomalous_fraction_positive_windows": 0.99,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.6379585326953748,
+      "expected_random_guess_hr1_positive_windows": 0.6320574162679427,
+      "expected_random_guess_hr3_positive_windows": 0.6968478259797467,
+      "mixed_windows_below_50_percent": 226,
+      "dropped_trailing_messages": 14
+    },
+    {
+      "split": "test",
+      "window_size": 100,
+      "total_windows": 9495,
+      "positive_windows": 802,
+      "window_anomaly_ratio": 0.08446550816219063,
+      "mean_anomalous_messages_per_positive_window": 57.69950124688279,
+      "mean_anomalous_fraction_per_positive_window": 0.5769950124688279,
+      "median_anomalous_fraction_positive_windows": 0.64,
+      "p90_anomalous_fraction_positive_windows": 1.0,
+      "share_positive_windows_fraction_gt_50_percent": 0.5810473815461347,
+      "expected_random_guess_hr1_positive_windows": 0.5769950124688279,
+      "expected_random_guess_hr3_positive_windows": 0.6996695722043067,
+      "mixed_windows_below_50_percent": 331,
+      "dropped_trailing_messages": 55
+    }
+  ],
+  "localization": [
+    {
+      "split": "train",
+      "fraction_bins": [
+        {
+          "bin": "(0,0.25]",
+          "windows": 550,
+          "expected_random_hr1": 0.04916363636363637,
+          "expected_random_hr3": 0.13057628605161076
+        },
+        {
+          "bin": "(0.25,0.5]",
+          "windows": 319,
+          "expected_random_hr1": 0.423166144200627,
+          "expected_random_hr3": 0.803634095416451
+        },
+        {
+          "bin": "(0.5,0.75]",
+          "windows": 75,
+          "expected_random_hr1": 0.5992,
+          "expected_random_hr3": 0.9304733869305297
+        },
+        {
+          "bin": "(0.75,1.0]",
+          "windows": 2426,
+          "expected_random_hr1": 0.9965210222588623,
+          "expected_random_hr3": 0.9999174858431719
+        }
+      ],
+      "mixed_windows": {
+        "count": 869,
+        "mean_anomalous_count": 18.645569620253166,
+        "expected_random_hr1": 0.1864556962025316,
+        "expected_random_hr3": 0.37764814012224823
+      },
+      "runs_positive_windows": {
+        "mean": 4.870919881305638,
+        "median": 1.0,
+        "p90": 12.0,
+        "share_exactly_one_run": 0.8059347181008902
+      }
+    },
+    {
+      "split": "val",
+      "fraction_bins": [
+        {
+          "bin": "(0,0.25]",
+          "windows": 203,
+          "expected_random_hr1": 0.039605911330049266,
+          "expected_random_hr3": 0.10577874857959307
+        },
+        {
+          "bin": "(0.25,0.5]",
+          "windows": 24,
+          "expected_random_hr1": 0.36874999999999997,
+          "expected_random_hr3": 0.742963048855906
+        },
+        {
+          "bin": "(0.5,0.75]",
+          "windows": 42,
+          "expected_random_hr1": 0.625,
+          "expected_random_hr3": 0.9461329033778011
+        },
+        {
+          "bin": "(0.75,1.0]",
+          "windows": 358,
+          "expected_random_hr1": 0.9864804469273742,
+          "expected_random_hr3": 0.9996698486403195
+        }
+      ],
+      "mixed_windows": {
+        "count": 227,
+        "mean_anomalous_count": 7.440528634361233,
+        "expected_random_hr1": 0.07440528634361233,
+        "expected_random_hr3": 0.17314625169250725
+      },
+      "runs_positive_windows": {
+        "mean": 1.9936204146730463,
+        "median": 1.0,
+        "p90": 2.0,
+        "share_exactly_one_run": 0.7878787878787878
+      }
+    },
+    {
+      "split": "test",
+      "fraction_bins": [
+        {
+          "bin": "(0,0.25]",
+          "windows": 258,
+          "expected_random_hr1": 0.06201550387596899,
+          "expected_random_hr3": 0.16276840545943538
+        },
+        {
+          "bin": "(0.25,0.5]",
+          "windows": 78,
+          "expected_random_hr1": 0.3825641025641025,
+          "expected_random_hr3": 0.7571201814058954
+        },
+        {
+          "bin": "(0.5,0.75]",
+          "windows": 109,
+          "expected_random_hr1": 0.6320183486238532,
+          "expected_random_hr3": 0.9482438880472956
+        },
+        {
+          "bin": "(0.75,1.0]",
+          "windows": 357,
+          "expected_random_hr1": 0.9748459383753503,
+          "expected_random_hr3": 0.9992347068697608
+        }
+      ],
+      "mixed_windows": {
+        "count": 336,
+        "mean_anomalous_count": 13.642857142857142,
+        "expected_random_hr1": 0.13642857142857143,
+        "expected_random_hr3": 0.30074292487557797
+      },
+      "runs_positive_windows": {
+        "mean": 6.653366583541147,
+        "median": 1.0,
+        "p90": 27.0,
+        "share_exactly_one_run": 0.628428927680798
+      }
+    }
+  ]
+}
